@@ -1,0 +1,31 @@
+[build]
+  command = "npm run build"
+  publish = "public"
+  functions = "netlify/functions"
+
+[dev]
+  command = "npm run dev"
+  port = 3000
+
+[[redirects]]
+  from = "/partner-portal"
+  to = "/partner-portal.html"
+  status = 200
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+[context.production]
+  environment = { VITE_APP_ENV = "production" }
+
+[context.preview]
+  environment = { VITE_APP_ENV = "preview" }
+
+[context.develop]
+  environment = { VITE_APP_ENV = "development" }
+
+[[edge_functions]]
+  path = "/api/*"
+  function = "api"

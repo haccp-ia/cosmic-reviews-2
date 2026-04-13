@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Windows-MCP__FileSystem",
+      "Read(//d D:/**)",
+      "Bash(cp auth.js auth.backup.js)",
+      "Bash(cp auth-updated.js auth.js)",
+      "Bash(cp api.js api.backup.js)",
+      "Bash(cp api-updated.js api.js)",
+      "mcp__9bb87d7b-0ee2-4603-a73b-c3a4d8d4df1e__get_cost",
+      "mcp__9bb87d7b-0ee2-4603-a73b-c3a4d8d4df1e__confirm_cost",
+      "mcp__9bb87d7b-0ee2-4603-a73b-c3a4d8d4df1e__create_project",
+      "mcp__dffad798-8970-4f8a-b25e-312f66ea423a__netlify-project-services-updater",
+      "mcp__9bb87d7b-0ee2-4603-a73b-c3a4d8d4df1e__apply_migration",
+      "mcp__9bb87d7b-0ee2-4603-a73b-c3a4d8d4df1e__get_project",
+      "mcp__dffad798-8970-4f8a-b25e-312f66ea423a__netlify-deploy-services-updater",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m 'Initial commit: Cosmic Reviews 2 - Landing page, portal, and backend setup:*)"
+    ]
+  }
+}
